@@ -1,6 +1,6 @@
 ---
 title: "Talk on Nepal's MRV and transparency system at the Eurasia Network webinar"
-date: 2026-12-19
+date: 2026-10-14
 categories: activities
 tags: [UNFCCC, ETF, transparency, MRV, CBIT, Nepal]
 ---
